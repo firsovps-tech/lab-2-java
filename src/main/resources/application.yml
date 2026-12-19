@@ -1,0 +1,13 @@
+spring:
+  ai:
+    gigachat:
+      base-url: ${GIGACHAT_BASE_URL:https://api.giga.chat}
+      auth:
+        scope: GIGACHAT_API_PERS
+        unsafe-ssl: true   # только для локальной отладки!
+        bearer:
+          api-key: ${GIGACHAT_API_KEY}
+      chat:
+        options:
+          model: GigaChat-2
+          temperature: 0.1   # фиксируем для всех прогонов
